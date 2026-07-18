@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Blog</title>
+
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+</head>
+
+<body>
+
+<header>
+
+    <div class="main-header">
+
+        <div style="display:flex; align-items:center;">
+            <img src="./assets/JS BLOG LOGO.PNG" class="header-logo" alt="Logo">
+            <h2 class="logo">Programming Blog</h2>
+        </div>
+
+        <nav>
+            <a href="#projects">
+                <i class="fa-solid fa-diagram-project"></i> Projects
+            </a>
+
+            <a href="#contacts">
+                <i class="fa-solid fa-address-book"></i> Contacts
+            </a>
+
+            <a href="#about">
+                <i class="fa-solid fa-people-group"></i> About Us
+            </a>
+        </nav>
+
+    </div>
+
+</header>
+
+<main>
+
+    <!-- JUMBOTRON -->
+
+    <section id="jumbotron">
+
+        <div class="jumbotron">
+
+            <h1 class="jumbotron-title">Get Programming Tips Here!</h1>
+
+            <div class="header-flex">
+
+                <div>
+
+                    <h2 class="jumbotron-text">
+                        New to Programming?<br>
+                        Learn through simple
+                        <span style="color:#f4a261;">Game and Web</span>
+                        development!
+                    </h2>
+
+                    <div class="mini-text-flex">
+                        <p class="mini-text">Learn Basic Programming Here</p>
+
+                        <button id="icon-up" onclick="changeText()">
+                            <i class="far fa-hand-point-up"></i>
+                        </button>
+
+                        <button id="icon-down" class="icon-down">
+                            <i class="far fa-hand-point-down"></i>
+                        </button>
+                    </div>
+
+                </div>
+
+                <div>
+                    <img class="jumbotron-img"
+                        src="./assets/proggramming illustration.jpg"
+                        alt="Programming">
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- MAIN CONTENT -->
+
+    <div class="main-content">
+
+        <aside>
+
+            <div>
+
+                <h3 class="aside-title">It's JL!</h3>
+
+                <img class="profile-picture"
+                    src="./assets/4a4332b6-0e55-4bae-8166-a9e2f98d0519.jpg"
+                    alt="John Louie"
+                    width="150">
+
+                <h3>John Louie Janolino</h3>
+
+                <p>Grade 11 STEM Student</p>
+                <p>Aspiring Computer Engineer</p>
+
+            </div>
+            <div class="toggle">
+                <button class="btn" id="green">
+                    <i class="fa fa-thumbs-up fa-lg"></i>
+                    </button>
+                    <button class="btn" id="red">
+                    <i class="fa fa-thumbs-down fa-lg"></i>
+                    </button>
+            </div>
+
+        </aside>
+
+        <div class="content">
+
+            <article id="maps">
+
+                <h2 class="article-title">My Address</h2>
+
+                <div class="maps">
+
+                    <iframe
+                        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3861.3348729733207!2d121.00629499999998!3d14.579984500000002!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3397c996958401bd%3A0x7e19af716402912e!2s1971%20Pedro%20Gil%20St%2C%20Santa%20Ana%2C%20Manila%2C%20Metro%20Manila!5e0!3m2!1sen!2sph!4v1783784079399!5m2!1sen!2sph"
+                        width="500"
+                        height="350"
+                        style="border:0;"
+                        allowfullscreen=""
+                        loading="lazy"
+                        referrerpolicy="strict-origin-when-cross-origin">
+                    </iframe>
+
+                </div>
+
+            </article>
+
+        </div>
+
+    </div>
+
+    <!-- PROJECTS -->
+
+    <section id="projects" class="content-section">
+
+        <h2>Projects</h2>
+
+        <p>
+            Here are some beginner projects created using HTML, CSS, and JavaScript.
+        </p>
+
+        <div class="card-container">
+
+            <div class="card">
+                <i class="fa-solid fa-code"></i>
+                <h3>Personal Blog</h3>
+                <p>A simple responsive programming blog.</p>
+            </div>
+
+            <div class="card">
+                <i class="fa-solid fa-laptop-code"></i>
+                <h3>Portfolio</h3>
+                <p>Show your skills and achievements online.</p>
+            </div>
+
+            <div class="card">
+                <i class="fa-brands fa-js"></i>
+                <h3>JavaScript</h3>
+                <p>Practice DOM manipulation and events.</p>
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- ABOUT -->
+
+    <section id="about" class="content-section">
+
+        <h2>About Us</h2>
+
+        <p>
+            Programming Blog is a simple website created to help beginners learn HTML, CSS, and JavaScript through fun and easy projects.
+        </p>
+
+        <p>
+            Our goal is to make programming enjoyable for everyone.
+        </p>
+
+    </section>
+
+    <!-- CONTACTS -->
+
+    <section id="contacts" class="content-section">
+
+        <h2>Contacts</h2>
+
+        <p><i class="fa-solid fa-envelope"></i> johnlouiejanolino07@gmail.com</p>
+        <p><i class="fa-solid fa-phone"></i> +63 9632315354</p>
+        <p><i class="fa-brands fa-facebook"></i> Programming Blog</p>
+
+    </section>
+
+</main>
+
+<!-- FOOTER -->
+
+<footer class="footer">
+
+    <div class="main-footer">
+
+        <h3 class="info-top">Programming Blog</h3>
+
+        <div class="social-media">
+            <i class="fab fa-instagram"></i>
+            <i class="fab fa-twitter"></i>
+            <i class="fab fa-facebook"></i>
+            <i class="fas fa-envelope"></i>
+        </div>
+
+        <p class="info-center">
+            Copyright &copy; 2026 Programming Blog. All rights reserved.
+        </p>
+
+    </div>
+
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>

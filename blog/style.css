@@ -1,0 +1,306 @@
+/* ========================= */
+/* GENERAL */
+/* ========================= */
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+    margin:0;
+    font-family:Arial, Helvetica, sans-serif;
+    background:white;
+}
+
+/* ========================= */
+/* HEADER */
+/* ========================= */
+
+.main-header{
+    background:cadetblue;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:15px 40px;
+}
+
+.header-logo{
+    width:40px;
+    margin-right:15px;
+}
+
+.logo{
+    color:white;
+    margin:0;
+}
+
+nav{
+    display:flex;
+    gap:20px;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    font-weight:bold;
+    transition:.3s;
+}
+
+nav a:hover{
+    color:gold;
+}
+
+/* ========================= */
+/* JUMBOTRON */
+/* ========================= */
+
+main{
+    margin-top:20px;
+}
+
+#jumbotron{
+    width:100%;
+}
+
+.jumbotron{
+    padding:30px;
+    background-color:rgb(38,70,83);
+}
+
+.header-flex{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    flex-wrap:wrap;
+    gap:30px;
+}
+
+.jumbotron-title{
+    color:rgb(224,251,252);
+    text-align:center;
+    font-size:34px;
+}
+
+.jumbotron-text{
+    color:rgb(224,251,252);
+    padding-bottom:15px;
+    border-bottom:8px solid rgb(244,162,97);
+    line-height:1.5;
+}
+
+.jumbotron-img{
+    width:380px;
+    height:auto;
+}
+
+.mini-text-flex{
+    display:flex;
+    align-items:center;
+    margin-top:20px;
+}
+
+.mini-text{
+    color:white;
+    margin-right:10px;
+}
+
+.fa-hand-point-up,
+.fa-hand-point-down{
+    color:white;
+    font-size:20px;
+}
+
+.icon-down{
+    display:none;
+}
+
+button{
+    background:none;
+    border:none;
+}
+
+button:hover{
+    cursor:pointer;
+    transform:translateY(5px);
+}
+
+/* ========================= */
+/* MAIN CONTENT */
+/* ========================= */
+
+.main-content{
+    display:flex;
+    justify-content:flex-start;
+    margin:20px;
+    gap:30px;
+}
+
+aside{
+    max-width:18%;
+    max-height:800px;
+    border-radius:10px;
+    box-shadow:0 0 30px gainsboro;
+    padding:20px;
+    text-align:center;
+    margin-top:50px;
+}
+
+.aside-title{
+    margin-top:20px;
+    font-size:25px;
+    border-top:5px solid rgb(38,70,83);
+    border-radius:5px;
+    color:cadetblue;
+}
+
+.profile-picture{
+    border:3px solid cadetblue;
+    border-radius:50%;
+    padding:3px;
+    box-shadow:0 0 40px gainsboro;
+}
+
+.content{
+    margin-left:5%;
+    max-width:65%;
+}
+
+article{
+    max-width:100%;
+}
+
+.article-title{
+    text-align:center;
+    font-size:30px;
+    margin:50px 0 30px;
+    color:cadetblue;
+}
+
+.maps{
+    padding:10px;
+}
+
+iframe{
+    display:block;
+    margin:auto;
+    padding:10px;
+    box-shadow:0 0 40px gainsboro;
+    border-radius:10px;
+    max-width:100%;
+}
+
+/* ========================= */
+/* CONTENT */
+/* ========================= */
+
+.content-section{
+    padding:60px 40px;
+    text-align:center;
+}
+
+.content-section h2{
+    color:cadetblue;
+    font-size:32px;
+    margin-bottom:20px;
+}
+
+.content-section p{
+    font-size:18px;
+    line-height:1.6;
+}
+
+/* ========================= */
+/* CARDS */
+/* ========================= */
+
+.card-container{
+    display:flex;
+    justify-content:center;
+    gap:25px;
+    flex-wrap:wrap;
+    margin-top:40px;
+}
+
+.card{
+    width:250px;
+    padding:20px;
+    border-radius:10px;
+    background:white;
+    box-shadow:0px 3px 12px rgba(0,0,0,.15);
+    transition:.3s;
+}
+
+.card:hover{
+    transform:translateY(-8px);
+}
+
+.card i{
+    font-size:45px;
+    color:cadetblue;
+}
+
+.card h3{
+    margin-top:15px;
+}
+
+/* ========================= */
+/* FOOTER */
+/* ========================= */
+
+.footer{
+    background:rgb(38,70,83);
+    margin-top:50px;
+}
+
+.main-footer{
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    width:100%;
+}
+
+.info-top{
+    text-align:center;
+    color:rgb(224,251,252);
+    padding-top:15px;
+}
+
+.social-media{
+    display:flex;
+    justify-content:center;
+    gap:15px;
+    margin:10px 0;
+}
+
+.social-media i{
+    color:white;
+    font-size:30px;
+}
+
+.info-center{
+    text-align:center;
+    color:rgb(224,251,252);
+    border-top:1px solid white;
+    padding:15px;
+}
+.toggle {
+    display: flex;
+    justify-content: center;
+    margin: 10px;
+}
+
+.btn {
+    background-color: transparent;
+}
+
+.button:hover {
+    cursor: pointer;
+}
+
+.green {
+    color: green;
+}
+
+.red {
+    color: red;
+}
